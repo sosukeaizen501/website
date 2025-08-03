@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        
+       body {
+            background-color: #fdf4fe; 
+        }
+
+
+        .team-section {
+            background: linear-gradient(to right, #0066ff, #00ccff, #00ffcc);
+            padding: 60px 40px;
+            border-radius: 30px;
+            }
+
+       
+        .topsection {
+        
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(to right, #225aaf, #12a1c5, #00ffcc);
+            padding-inline: 20px;
+            color : white;
+            padding-top: 2%;
+            padding-bottom: none;
+            border-radius : 10px;
+            margin-bottom: 10px;
+            padding-bottom: 13px;
+
+        }
+
+        .top {
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+            margin-top: none;
+            padding-top : none;
+            
+        }
+
+        .logo {
+            display: inline-block;
+            width: 130px;
+            height: auto;
+            size: 30px;
+            border-radius: 20%;
+        }
+
+        .vagdevi-logo {
+            display: flex;
+            justify-content: left;
+
+        }
+
+        .nav-buttons {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .dropbtn {
+            cursor: pointer;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #ffffff;
+            border-radius: 10px;
+            min-width: 200px;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+            top: 100%;
+            left: 0;
+            overflow: hidden;
+        }
+
+        .dropdown-content a {
+            color: #000;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            font-family: 'Segoe UI', sans-serif;
+            transition: background 0.2s;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #f1f1f1;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+
+       .sathpatha,.tagline {
+
+            text-align: center;
+            font-size: 30px;
+            font-weight: bold;
+            margin-top: 0;
+            vertical-align: middle;
+        }
+
+        .home {
+            padding: 10px 22px;
+            border: none;
+            margin: 0 10px;
+            border-radius: 12px;
+            background: rgba(235, 245, 255, 0.15); 
+            color: #ffffff;
+            font-weight: 600;
+            font-family: 'Segoe UI', sans-serif;
+            backdrop-filter: blur(6px);
+            box-shadow: 0 0 10px rgba(225,255,255,0.1);
+            transition: all 0.3s ease-in-out;
+            cursor: pointer;  
+            padding-bottom: 5px;
+                    margin-bottom : 10px;
+            }
+            
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            top: 110%;
+            left: 0;
+            z-index: 99;
+            background: rgba(235, 245, 255, 0.15); 
+            backdrop-filter: blur(8px); 
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+            padding: 8px 0;
+            flex-direction: column;
+            min-width: 180px;
+        }
+        .dropdown-content .home {
+            background: transparent;
+            color: #ffffff;
+            font-weight: 600;
+            font-family: 'Segoe UI', sans-serif;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 0;
+            text-align: left;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            width: 100%;
+        }
+
+
+        .dropdown-content .home:hover {
+            background: rgba(255, 255, 255, 0.3);
+            color: #000;
+            transform: translateX(5px);
+            box-shadow: inset 0 0 10px rgba(255,255,255,0.2);
+        }
+
+
+    .home:hover {
+       background: rgba(255, 255, 255, 0.3);
+        color: #000;
+        transform: translateY(-2px);
+        box-shadow: 0 0 20px rgba(255,255,255,0.3);
+    }
+
+    .school-image {
+        width: 92%;
+        height: auto;
+        margin-left: auto;
+        margin-right: auto;
+        border : solid 2px #3fbed1;
+        border-radius: 25px;
+    }
+
+    .welcome-msg {
+        font-size: 30px;
+        color: #961038;
+        margin-top: 25px;
+        text-align: center;
+        text-decoration: dotted underline;
+        font-family: 'Roboto', sans-serif;
+        font-weight: bold;
+    }
+
+    .vagdevi-info {
+            display: inline-block;
+            vertical-align: top;
+            margin-left: 400px;
+            margin-top: none;
+        }
+
+        .chair-person-images {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            justify-content: center;
+            margin-top: 20px;
+    
+        }
+
+        .chair-person-images img {
+            display: grid 1fr 1fr 1fr 1fr;
+            width: 265px;
+            height: auto;
+            border-radius: 10px;
+            margin-bottom: 1px;
+        }
+
+        .chair-person-section {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+            justify-items: center;
+            padding: 40px;
+            background-color: linear-gradient(to right, #0066ff, #00ccff, #00ffcc);
+            }
+
+            .person-card {
+            text-align: center;
+            background-color: linear-gradient(to bottom, #0a517d, #528ac2);
+            border: 2px solid#ccc;
+            border-radius: 12px;
+            padding: 15px;
+            width: 240px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            }
+
+            .person-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            }
+
+            .name {
+            font-weight: bold;
+            font-size: 18px;
+            color: #333;
+            margin: 5px 0;
+            }
+
+            .role {
+            font-size: 16px;
+            color: #666;
+            margin-top: -5px;
+            }
+
+            .information {
+            font-size: 15px;
+            color: #666;
+            margin-top: 10px;
+            line-height: 1.6;
+            text-align: justify;
+            padding: 0 20px;
+            max-width: 1350px;
+            margin-left: auto;
+            margin-right: auto;
+            font-family: 'Roboto', sans-serif;
+            font-weight: 500;
+        }
+
+        .our-institution {
+            font-size: 40px;
+            color: #bf4e70;
+            margin-top: 35px;
+            text-align: center;
+            text-decoration: dotted underline;
+            font-family: 'Roboto', sans-serif;
+            font-weight: bold;
+        }
+
+    .institution-list {
+        font-family: 'Roboto', sans-serif;
+        font-weight: 500;
+        font-size: 25px;
+        font-style: none;
+        color:  rgb(21, 40, 208) ;
+        line-height: 2;
+        
+    }
+
+    .footer {
+  background: #0a2540;
+  color: white;
+  padding: 40px 20px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  border-radius: 18px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-column {
+  flex: 0 0 250px;
+}
+
+.footer-column h3 {
+  color: #00ccff;
+  margin-bottom: 12px;
+}
+
+.footer-column p,
+.footer-column a {
+  color: #eee;
+  font-size: 14px;
+  text-decoration: none;
+  line-height: 1.6;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column li {
+  margin-bottom: 8px;
+}
+
+.footer-column a:hover {
+  text-decoration: underline;
+  color: #ffffff;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #1c3a5f;
+  margin-top: 30px;
+  padding-top: 15px;
+  font-size: 13px;
+  color: #aaa;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.social-icons img {
+  width: 28px;
+  height: 28px;
+  filter: brightness(0) invert(1); /* makes icons white-ish */
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.social-icons img:hover {
+  transform: scale(1.1);
+  filter: brightness(1.5);
+}
+
+
+</style>
+
+    <title>Vagdevi Group Of Institutions</title>
+
+    
+</head>
+
+<body>
+    
+    <div class="topsection">
+
+            <img class="logo" src="photos/image.png" alt="Vagdevi Logo">
+
+
+        <div class="vagdevi-info">
+
+            <h2 class="sathpatha">Sathpatha Education Trust</h2>
+            <h1 class="top">Vagdevi Group Of Institutions</h1>
+            <h3 class="tagline">ವಾಗ್ದೇವಿ ಸಮೂಹ ಶಿಕ್ಷಣ ಸಂಸ್ಥೆ</h3>
+        </div>
+
+
+        <div class="nav-buttons">
+            <a href="index.html" class="home">Home</a>
+            <a href="about.html" class="home" target="_blank">About Us</a>
+
+            <div class="dropdown">
+                <button class="home dropbtn">Facility</button>
+                <div class="dropdown-content">
+                <a href="smartclass.html" target="_blank">Smart Class</a>
+                <a href="transport.html" target="_blank">Transport</a>
+                <a href="computerlab.html" target="_blank">Computer Lab</a>
+                <a href="library.html" target="_blank">Library</a>
+                </div>
+            </div>
+
+                <a href="gallery.html" class="home" target="_blank">Gallery</a>
+                <a href="contactus.html" class="home" target="_blank">Contact Us</a>
+                <a href="achievements.html" class="home" target="_blank">Achievements</a>
+            </div>
+
+    </div>
+
+    <footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-column">
+      <h3>About Us</h3>
+      <p>Vagdevi Group of Institutions is committed to excellence in education and holistic development.</p>
+    </div>
+
+    <div class="footer-column">
+      <h3>Useful Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contactus.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+  <h3>Follow Us</h3>
+  <div class="social-icons">
+    <a href="https://www.instagram.com/vagdevibalaga/" target="_blank"><img src="https://png.pngtree.com/png-clipart/20221019/original/pngtree-instagram-social-platform-icon-png-image_8704818.png" alt="Instagram"></a>
+    <a href="https://www.facebook.com/vagdevigroupofinstitutionsthirthahalli" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Facebook_Logo_%282019%29.png/500px-Facebook_Logo_%282019%29.png" alt="Facebook"></a>
+    <a href="https://youtube.com/@vagdevischoolthirthahalli1335?si=5I9NXNxhmr1xUqK2" target="_blank"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW6rO2Etx9jEFDsDks7FkODWzYh6_-PUa8NA&s" alt="YouTube"></a>
+  </div>
+</div>
+
+
+    <div class="footer-column">
+      <h3>Contact</h3>
+      <p>Email: info@vagdevi.edu</p>
+      <p>Phone: +91 98765 43210</p>
+      <p>Address: Karnataka, India</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Vagdevi Group of Institutions. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+
+</html>
